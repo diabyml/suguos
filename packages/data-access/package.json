@@ -1,0 +1,1 @@
+{"name":"@sugu/data-access","private":true,"version":"0.0.0","type":"module","exports":{".":"./src/index.ts"},"scripts":{"build":"tsc --noEmit","lint":"tsc --noEmit","typecheck":"tsc --noEmit","test":"vitest run --passWithNoTests"},"dependencies":{"@sugu/supabase-types":"workspace:*"},"devDependencies":{"typescript":"^6.0.3","vitest":"latest"}}

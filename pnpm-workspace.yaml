@@ -1,0 +1,41 @@
+packages:
+  - apps/*
+  - packages/*
+
+settings:
+  disallowWorkspaceCycles: true
+  nodeLinker: hoisted
+  minimumReleaseAge: 1440
+  minimumReleaseAgeExclude:
+    - '@sugu/*'
+    - '@tanstack/*'
+    - '@expo/*'
+    - expo
+    - expo-*
+    - react
+    - react-dom
+    - react-native
+    - electron
+    - '@electron/*'
+    - '@electron-forge/*'
+    - supabase
+    - turbo
+    - typescript
+    - vitest
+
+blockExoticSubdeps: false
+
+onlyBuiltDependencies:
+  - electron
+  - esbuild
+
+minimumReleaseAgeExclude:
+  - '@rolldown/binding-linux-s390x-gnu@1.2.4'
+
+allowBuilds:
+  electron: true
+  electron-winstaller: false
+  esbuild: true
+  unrs-resolver: false
+
+nodeLinker: hoisted

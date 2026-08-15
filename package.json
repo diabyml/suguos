@@ -1,0 +1,28 @@
+{
+  "name": "sugu-os",
+  "private": true,
+  "packageManager": "pnpm@11.21.0",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "turbo run dev --parallel",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "check:boundaries": "node scripts/check-boundaries.mjs",
+    "check:electron-security": "node scripts/check-electron-security.mjs",
+    "check:i18n": "pnpm --filter @sugu/i18n test",
+    "ci": "pnpm check:boundaries && pnpm check:electron-security && turbo run lint typecheck test build",
+    "db:start": "supabase start",
+    "db:stop": "supabase stop",
+    "db:reset": "supabase db reset --local",
+    "db:test": "supabase test db",
+    "db:types": "supabase gen types --lang typescript --local > packages/supabase-types/src/database.ts"
+  },
+  "devDependencies": {
+    "supabase": "latest",
+    "turbo": "latest",
+    "typescript": "^6.0.3",
+    "vitest": "latest"
+  }
+}

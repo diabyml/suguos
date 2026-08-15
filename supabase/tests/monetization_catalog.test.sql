@@ -1,0 +1,12 @@
+begin;
+select plan(8);
+select has_table('public', 'plans', 'plans exists');
+select has_table('public', 'plan_versions', 'plan versions exist');
+select has_table('public', 'plan_prices', 'plan prices exist');
+select has_table('public', 'entitlement_definitions', 'entitlement definitions exist');
+select has_table('public', 'plan_entitlements', 'plan entitlements exist');
+select is((select count(*)::integer from public.plan_prices), 0, 'no commercial prices are invented');
+select is((select count(*)::integer from public.entitlement_definitions), 22, 'all foundation entitlement definitions are seeded');
+select is((select count(*)::integer from public.plan_entitlements where plan_version_id = '00000000-0000-4000-8000-000000000101'), 22, 'development plan uses the real entitlement mapping path');
+select * from finish();
+rollback;

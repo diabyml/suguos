@@ -1,0 +1,39 @@
+{
+  "brand": "Sugu",
+  "products": {
+    "sugu_os": "Parent merchant operating system",
+    "sugu_business": "Mobile + desktop back office",
+    "sugu_commerce": "Web + WhatsApp commerce front office"
+  },
+  "colors": {
+    "emerald": "#0D5B46",
+    "gold": "#D4A017",
+    "charcoal": "#111827",
+    "warm_neutral": "#F2F4F5",
+    "white": "#FFFFFF"
+  },
+  "tagline": "Run your business. Sell everywhere.",
+  "asset_usage": {
+    "logos/sugu-logo-horizontal.png": "Primary Sugu corporate logo",
+    "logos/sugu-logo-stacked.png": "Stacked/compact Sugu logo",
+    "marks/sugu-mark.png": "Standalone mark for compact UI and social use",
+    "subbrands/sugu-business-logo.png": "Sugu Business back-office logo",
+    "subbrands/sugu-commerce-logo.png": "Sugu Commerce front-office logo",
+    "web/favicons/favicon.ico": "Browser favicon bundle",
+    "mobile/ios/app-store-1024.png": "iOS master app icon",
+    "mobile/android/play-store-512.png": "Android/Play Store master icon",
+    "desktop/windows/sugu-business.ico": "Electron/Windows application icon",
+    "desktop/macos/sugu-business.icns": "macOS application icon (included)",
+    "splash/sugu-business-splash-mobile-fr.png": "Canonical French mobile splash screen",
+    "splash/sugu-business-splash-desktop-fr.png": "Canonical French Electron desktop splash screen"
+  },
+  "notes": [
+    "Generated raster assets are design outputs; for final trademark/brand production, recreate the chosen logo geometry as source vector artwork (SVG/PDF) in a vector editor.",
+    "Do not use the presentation guide image itself as an app icon.",
+    "Keep safe padding around the Sugu mark; do not stretch, skew, or recolor outside the approved palette.",
+    "The app icons intentionally use richer depth than the flat corporate mark.",
+    "Production splash screens are French (fr-ML) and use: « Gérez votre entreprise. Vendez partout. »"
+  ],
+  "launch_locale": "fr-ML",
+  "tagline_fr": "Gérez votre entreprise. Vendez partout."
+}

@@ -1,0 +1,14 @@
+node_modules/
+.turbo/
+dist/
+.output/
+.vite/
+coverage/
+.env
+.env.*
+!.env.example
+supabase/.temp/
+supabase/.branches/
+apps/*/out/
+apps/*/release/
+*.local
